@@ -71,8 +71,8 @@ export default function Home() {
       />
 
       {/* Header */}
-      <header className="flex justify-center mt-6 md:mt-10 items-center text-center text-2xl md:text-3xl tracking-widest text-primary font-bold relative z-20">
-        BioVibe <br /> PEPTIDES
+      <header className="flex justify-center flex-col mt-6 md:mt-10 items-center text-center text-2xl md:text-3xl tracking-widest text-primary font-bold relative z-20">
+        <span>BioVibe</span><span className="text-primary-foreground">PEPTIDES</span>
       </header>
 
       {/* Content */}
@@ -366,8 +366,8 @@ export default function Home() {
       </section>
       <footer className="bg-primary/30 py-16 px-6">
         <div className="max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
-          <div className="flex justify-center items-center text-center text-3xl tracking-widest text-primary font-bold">
-            BioVibe <br /> PEPTIDES
+          <div className="flex flex-col justify-center items-center text-center text-3xl tracking-widest text-primary font-bold">
+            <span>BioVibe</span><span className="text-primary-foreground">PEPTIDES</span>
           </div>
 
           {/* Copyright */}
