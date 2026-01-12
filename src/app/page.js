@@ -395,7 +395,7 @@ export default function Home() {
 
           {/* Copyright */}
           <p className="text-[#0b2e27] text-sm">
-            © 2026 BioVibe. All Rights Reserved. (813) 738-7318
+            © 2026 BioVibe. All Rights Reserved. <a href="mailto:support@biovibepeptides.com" className="underline hover:text-primary">support@biovibepeptides.com</a>
           </p>
         </div>
       </footer>
